@@ -2,7 +2,12 @@
 
 ---
 
-[![GitHub Roast 评分卡](https://ghfind.com/api/card/mini/latedreamxd?theme=dark&lang=zh)](https://ghfind.com/u/latedreamxd?ref=badge)
+<a href="https://ghfind.com/u/latechan?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/latechan?theme=dark&lang=zh" />
+    <img src="https://ghfind.com/api/card/mini/latechan?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
+  </picture>
+</a>
 
 ---
 
